@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OverlayData>
+  <MarkerCategory name="flux_n00bs" DisplayName="FluX: n00bs Training Squad">
+    <MarkerCategory name="sub1" DisplayName="Sub 1">
+      <MarkerCategory name="p1" DisplayName="Lotus | HealTank">
+        <MarkerCategory name="soto" DisplayName="SOTO">
+          <MarkerCategory name="tof" DisplayName="Temple Of Febe">
+            <MarkerCategory name="mark" DisplayName="Subgroup Markers" minimapVisibility="0" mapVisibility="0" />
+            <MarkerCategory name="pool" DisplayName="Empowered Pools">
+              <MarkerCategory name="d1-m" DisplayName="Dodge1: Malice" minimapVisibility="0" mapVisibility="0" />
+              <MarkerCategory name="d1-1" DisplayName="Dodge1: Subgroup1" minimapVisibility="0" mapVisibility="0" />
+              <MarkerCategory name="m1-1" DisplayName="Mark: Subgroup1" minimapVisibility="0" mapVisibility="0" />
+              <MarkerCategory name="d1-2" DisplayName="Dodge1: Subgroup2" minimapVisibility="0" mapVisibility="0" />
+              <MarkerCategory name="d2-1" DisplayName="Dodge2: Subgroup1" minimapVisibility="0" mapVisibility="0" />
+              <MarkerCategory name="d2-2" DisplayName="Dodge2: Subgroup2" minimapVisibility="0" mapVisibility="0" />
+              <MarkerCategory name="d3-1" DisplayName="Dodge3: Subgroup1" minimapVisibility="0" mapVisibility="0" />
+              <MarkerCategory name="d3-2" DisplayName="Dodge3: Subgroup2" minimapVisibility="0" mapVisibility="0" />
+            </MarkerCategory>
+          </MarkerCategory>
+        </MarkerCategory>
+      </MarkerCategory>
+    </MarkerCategory>
+  </MarkerCategory>
+</OverlayData>
