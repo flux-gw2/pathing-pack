@@ -6,48 +6,62 @@
     <!-- ============================================================ -->
     <MarkerCategory name="sub2" DisplayName="Sub 2">
       <MarkerCategory name="p2" DisplayName="LeeeX | BoonDPS">
+        <!-- SotO -->
+        <MarkerCategory name="soto" DisplayName="Secrets of the Obscure">
+          <MarkerCategory name="tof" DisplayName="Tower of Fear">
+            <MarkerCategory name="mark" DisplayName="Stack Mark" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+          </MarkerCategory>
+        </MarkerCategory>
         <!-- Wing 8 -->
         <MarkerCategory name="w8" DisplayName="Wing 8">
           <MarkerCategory name="camp" DisplayName="Camp and Greer Pre-Event">
-            <MarkerCategory name="dps_stack" DisplayName="DPS Stack" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="dps_stack" DisplayName="DPS Stack" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="leap_start" DisplayName="Leap Start" iconFile="Data/icons/raptor.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="paratrooper_start" DisplayName="Paratrooper Start" iconFile="Data/icons/Top.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
           <MarkerCategory name="greer" DisplayName="Greer">
-            <MarkerCategory name="mount_location" DisplayName="Mount Location" iconFile="Data/icons/raptor.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="bond_of_faith" DisplayName="Bond of Faith" iconFile="Data/icons/bond-of-faith.png" iconSize="2.5" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="tank_ceiling" DisplayName="Tank Ceiling" iconFile="Data/icons/Top.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="dps_ceiling" DisplayName="DPS Ceiling" iconFile="Data/icons/Top.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="cm_feedback" DisplayName="CM: Feedback Locations" />
+            <MarkerCategory name="dps_stack" DisplayName="DPS Stack" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="attack_here" DisplayName="Attack Here" iconFile="Data/icons/attack-here.png" iconSize="4" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="nm" DisplayName="Normal Mode">
+              <MarkerCategory name="dps_stack" DisplayName="DPS Stack" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+              <MarkerCategory name="attack_here" DisplayName="Attack Here" iconFile="Data/icons/attack-here.png" iconSize="4" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            </MarkerCategory>
+            <MarkerCategory name="cm" DisplayName="Challenge Mode">
+              <MarkerCategory name="cm_feedback" DisplayName="CM: Feedback Locations (TODO)" />
+            </MarkerCategory>
           </MarkerCategory>
           <MarkerCategory name="decima" DisplayName="Decima">
-            <MarkerCategory name="nm_spread_stack" DisplayName="NM: Stacking for Spreads">
-              <MarkerCategory name="arrow" DisplayName="Spread 2" iconFile="Data/icons/spread-2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="nm" DisplayName="Normal Mode">
+              <MarkerCategory name="arrow_bait" DisplayName="Arrow Bait Locations" iconFile="Data/icons/spread-2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+              <MarkerCategory name="dps_stack" DisplayName="DPS Stack Position" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
             </MarkerCategory>
-            <MarkerCategory name="cm_split" DisplayName="CM: Split Locations" />
-            <MarkerCategory name="nm_dps_stack" DisplayName="NM: DPS Stack Position" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="cm" DisplayName="Challenge Mode">
+              <MarkerCategory name="arrow_bait" DisplayName="Arrow Bait Locations (TODO)" />
+              <MarkerCategory name="split" DisplayName="Split Locations (TODO)" />
+            </MarkerCategory>
           </MarkerCategory>
           <MarkerCategory name="ura" DisplayName="Ura">
-            <MarkerCategory name="dps_stack" DisplayName="DPS Stack Position" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="cm_stack_below70" DisplayName="CM: Stack (below 70%)" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="dps_stack" DisplayName="DPS Stack Position" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="cm" DisplayName="Challenge Mode">
+              <MarkerCategory name="cm_stack_below70" DisplayName="CM: Stack (below 70%)" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+              <MarkerCategory name="toxic_geysers" DisplayName="Toxic Geyser Spawns" defaultToggle="0" fadeFar="7000" fadeNear="6750" heightOffset="0.75" iconSize="1.25" />
+            </MarkerCategory>
           </MarkerCategory>
         </MarkerCategory>
         <!-- Wing 7 -->
         <MarkerCategory name="w7" DisplayName="Wing 7">
-          <MarkerCategory name="gate" DisplayName="Gate" />
-          <MarkerCategory name="pre_djinns" DisplayName="Pre-Djinns" />
+          <MarkerCategory name="gate_pre_djinns" DisplayName="Gate &amp; Pre-Djinns">
+            <MarkerCategory name="targets" DisplayName="Targets" iconFile="Data/icons/attack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="split" DisplayName="Split" iconFile="Data/icons/your-problem.png" iconSize="4" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+          </MarkerCategory>
           <MarkerCategory name="sabir" DisplayName="Cardinal Sabir">
             <MarkerCategory name="cm_spread_stack" DisplayName="Stacking for Spreads" iconFile="Data/icons/spread-4.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="cm_portal" DisplayName="CM: Portal Locations" />
+            <MarkerCategory name="portals" DisplayName="Portals" iconFile="Data/icons/portal-exit.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
           <MarkerCategory name="adina" DisplayName="Cardinal Adina">
-            <MarkerCategory name="portal" DisplayName="Portal Locations">
-              <MarkerCategory name="purplecat2" DisplayName="Purple Cat 2" iconFile="Data/icons/purplecat_2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
-            <MarkerCategory name="start_pillar" DisplayName="Starting Pillar Position">
-              <MarkerCategory name="1" DisplayName="Pillar 1" iconFile="Data/icons/1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="2" DisplayName="Pillar 2" iconFile="Data/icons/2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="3" DisplayName="Pillar 3" iconFile="Data/icons/3.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="4" DisplayName="Pillar 4" iconFile="Data/icons/4.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="5" DisplayName="Pillar 5" iconFile="Data/icons/5.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
+            <MarkerCategory name="hands" DisplayName="Hands" iconFile="Data/icons/attack-here.png" iconSize="4" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="start_pillar" DisplayName="Starting Pillar Position" alpha="0.75" fadeNear="4000" fadeFar="4100" />
             <MarkerCategory name="slashspots" DisplayName="Overload/Slash Spots" iconFile="Data/icons/tornado-slash.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
           <MarkerCategory name="qadim2" DisplayName="Qadim the Peerless">
@@ -57,229 +71,197 @@
         </MarkerCategory>
         <!-- Wing 6 -->
         <MarkerCategory name="w6" DisplayName="Wing 6">
-          <MarkerCategory name="ca" DisplayName="Conjured Amalgamate">
-            <MarkerCategory name="cleave_spot" DisplayName="Cleave Spot for DPS" />
+          <MarkerCategory name="ca" DisplayName="Conjured Amalgamate (TODO)">
+            <MarkerCategory name="cleave_spot" DisplayName="Cleave Spot for DPS (TODO)" />
           </MarkerCategory>
-          <MarkerCategory name="sorting" DisplayName="Sorting and Appraisal" />
           <MarkerCategory name="twin_largos" DisplayName="Twin Largos">
-            <MarkerCategory name="kite_spot" DisplayName="Kite Spot for Charge" />
-            <MarkerCategory name="split_location" DisplayName="Split Location" iconFile="Data/icons/purplecat_2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="dps_stack" DisplayName="DPS Stack" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="split_location" DisplayName="Split Location" iconFile="Data/icons/your-problem.png" iconSize="4" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="dps_stack" DisplayName="DPS Stack" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
-          <MarkerCategory name="grand_courseway" DisplayName="Grand Courseway" />
-          <MarkerCategory name="qadim" DisplayName="Qadim">
-            <MarkerCategory name="portal" DisplayName="Portal Locations" />
-            <MarkerCategory name="lamp_path" DisplayName="Lamp Path + Skills" />
+          <MarkerCategory name="qadim" DisplayName="Qadim (TODO)">
+            <MarkerCategory name="lamp_path" DisplayName="Lamp Path + Skills" alpha="0.75" fadeFar="3000" fadeNear="2000" rotate-x="180" mapDisplaySize="35" />
           </MarkerCategory>
         </MarkerCategory>
         <!-- Wing 5 -->
         <MarkerCategory name="w5" DisplayName="Wing 5">
-          <MarkerCategory name="start" DisplayName="Start and Desmina" />
           <MarkerCategory name="sh" DisplayName="Soulless Horror">
-            <MarkerCategory name="safe_zone_tank" DisplayName="Safe Zone for Tank" />
+            <MarkerCategory name="tanking" DisplayName="Tanking" iconFile="Data/icons/tank-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
           <MarkerCategory name="river" DisplayName="River of Souls">
-            <MarkerCategory name="spawn_locations" DisplayName="Spawn Locations" />
-            <MarkerCategory name="enervator" DisplayName="Enervator Spawnpoints" alpha="0.75" fadeNear="4000" fadeFar="4100">
-              <MarkerCategory name="enervator" DisplayName="Enervator Spawn" iconFile="Data/icons/enervator.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
-            <MarkerCategory name="bomber" DisplayName="Bomber Spawnpoints" alpha="0.75" fadeNear="4000" fadeFar="4100">
-              <MarkerCategory name="bomber" DisplayName="Bomber Spawn" iconFile="Data/icons/bomber.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="l_bomber" DisplayName="Left Bomber" iconFile="Data/icons/l_bomber.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="r_bomber" DisplayName="Right Bomber" iconFile="Data/icons/r_bomber.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
-            <MarkerCategory name="blink" DisplayName="Blink Ahead" iconFile="Data/icons/blink.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="portal" DisplayName="Portal Spots" alpha="0.75" fadeNear="4000" fadeFar="4100">
-              <MarkerCategory name="portalentre" DisplayName="Portal Entrance" iconFile="Data/icons/portal_exe.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="portalexe" DisplayName="Portal Exit" iconFile="Data/icons/portal_entre.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
+            <MarkerCategory name="enemy_spawns" DisplayName="Enemy Spawns" iconFile="Data/icons/bomber.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
-          <MarkerCategory name="eater" DisplayName="Eater of Souls" />
-          <MarkerCategory name="broken_king" DisplayName="Broken King">
-            <MarkerCategory name="b_arrow" DisplayName="Broken King Arrow" iconFile="Data/markers/arrow.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="b_circle" DisplayName="Broken King Circle" iconFile="Data/markers/circle.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="b_heart" DisplayName="Broken King Heart" iconFile="Data/markers/heart.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="b_square" DisplayName="Broken King Square" iconFile="Data/markers/square.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="b_star" DisplayName="Broken King Star" iconFile="Data/markers/star.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="b_triangle" DisplayName="Broken King Triangle" iconFile="Data/markers/triangle.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="b_spiral" DisplayName="Broken King Spiral" iconFile="Data/markers/spiral.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="b_cross" DisplayName="Broken King Cross" iconFile="Data/markers/cross.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+          <MarkerCategory name="eater" DisplayName="Eater of Souls (TODO)" />
+                    <MarkerCategory name="broken_king" DisplayName="Broken King">
+            <MarkerCategory name="spread" DisplayName="Spread Markers" iconFile="Data/markers/arrow.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
-          <MarkerCategory name="dhuum" DisplayName="Dhuum">
-            <MarkerCategory name="cm_echo_trap" DisplayName="CM: Echo Trap" />
-            <MarkerCategory name="greater_death_mark" DisplayName="Greater Death Mark">
-              <MarkerCategory name="arrow" DisplayName="Greater Death Mark 1" iconFile="Data/markers/arrow.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="circle" DisplayName="Greater Death Mark 2" iconFile="Data/markers/circle.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
+                    <MarkerCategory name="dhuum" DisplayName="Dhuum">
+            <MarkerCategory name="cm_echo_trap" DisplayName="CM: Echo Trap (TODO)" />
+            <MarkerCategory name="greater_death_mark" DisplayName="Greater Death Mark" iconFile="Data/icons/spread-1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="reapers" DisplayName="Reapers" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
         </MarkerCategory>
         <!-- Wing 4 -->
         <MarkerCategory name="w4" DisplayName="Wing 4">
           <MarkerCategory name="cairn" DisplayName="Cairn the Indomitable">
-            <MarkerCategory name="stack_locations" DisplayName="Stack Locations and Order">
-              <MarkerCategory name="1" DisplayName="Agony 1 Stack" iconFile="Data/icons/spread-1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="2" DisplayName="Agony 2 Stack" iconFile="Data/icons/spread-2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="3" DisplayName="Agony 3 Stack" iconFile="Data/icons/spread-3.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
-            <MarkerCategory name="red_timer" DisplayName="Red Timer Reminder" />
+            <MarkerCategory name="stack_locations" DisplayName="Stack Locations and Order" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="red_timer" DisplayName="Red Timer Reminder (TODO)" />
           </MarkerCategory>
-          <MarkerCategory name="mo_transition" DisplayName="MO Transition" />
-          <MarkerCategory name="mo" DisplayName="Mursaat Overseer" />
+          <MarkerCategory name="mo_transition" DisplayName="MO Transition (TODO)" />
+          <MarkerCategory name="mo" DisplayName="Mursaat Overseer (TODO)" />
           <MarkerCategory name="samarog" DisplayName="Samarog">
-            <MarkerCategory name="cm_tank_spot" DisplayName="CM: Tank Spot" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="cm_portal_safe" DisplayName="CM: Portal Safe Spots" />
+            <MarkerCategory name="cm_tank_spot" DisplayName="CM: Tank Spot" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="cm_portal_safe" DisplayName="CM: Portal Safe Spots (TODO)" />
             <MarkerCategory name="cm_split_stack" DisplayName="CM: Split Stacking" iconFile="Data/icons/spread-1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
           <MarkerCategory name="deimos" DisplayName="Deimos">
-            <MarkerCategory name="cm_tank_pattern" DisplayName="CM: Tank Pattern" />
-            <MarkerCategory name="positions" DisplayName="Positions">
-              <MarkerCategory name="1" DisplayName="South" iconFile="Data/icons/kill.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="2" DisplayName="West" iconFile="Data/icons/kill.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="3" DisplayName="North" iconFile="Data/icons/kill.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="4" DisplayName="East" iconFile="Data/icons/kill.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
+            <MarkerCategory name="cm_tank_pattern" DisplayName="CM: Tank Pattern (TODO)" />
+            <MarkerCategory name="positions" DisplayName="Chains" iconFile="Data/icons/attack-here.png" iconSize="4" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
         </MarkerCategory>
         <!-- Wing 3 -->
-        <MarkerCategory name="w3" DisplayName="Wing 3">
-          <MarkerCategory name="escort" DisplayName="Escort">
-            <MarkerCategory name="glenna_path" DisplayName="Pathing for Glenna" />
-            <MarkerCategory name="portal" DisplayName="Portal Locations" />
+        <MarkerCategory name="w3" DisplayName="Wing 3 (TODO)">
+          <MarkerCategory name="escort" DisplayName="Escort (TODO)">
+            <MarkerCategory name="glenna_path" DisplayName="Pathing for Glenna (TODO)" />
           </MarkerCategory>
-          <MarkerCategory name="kc" DisplayName="Keep Construct" />
-          <MarkerCategory name="tc" DisplayName="Twisted Castle">
-            <MarkerCategory name="portal" DisplayName="Portal Locations" />
-            <MarkerCategory name="mechanics" DisplayName="Mechanics Markers" />
+          <MarkerCategory name="kc" DisplayName="Keep Construct (TODO)" />
+          <MarkerCategory name="tc" DisplayName="Twisted Castle (TODO)">
+            <MarkerCategory name="mechanics" DisplayName="Mechanics Markers (TODO)" />
           </MarkerCategory>
           <MarkerCategory name="xera" DisplayName="Xera">
-            <MarkerCategory name="tank_location" DisplayName="Tanking Location" />
+            <MarkerCategory name="tank_location" DisplayName="Tanking Location (TODO)" />
+            <MarkerCategory name="buttons" DisplayName="Buttons" iconFile="Data/icons/spread-2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
         </MarkerCategory>
         <!-- Wing 2 -->
         <MarkerCategory name="w2" DisplayName="Wing 2">
-          <MarkerCategory name="pre_sloth" DisplayName="Pre-Sloth"></MarkerCategory>
+          <MarkerCategory name="pre_sloth" DisplayName="Pre-Sloth (TODO)"></MarkerCategory>
           <MarkerCategory name="slothasor" DisplayName="Slothasor">
-            <MarkerCategory name="eating_locations" DisplayName="Eating Locations" />
+            <MarkerCategory name="eating_locations" DisplayName="Eating Locations (TODO)" />
             <MarkerCategory name="mesmerpull" DisplayName="Save Pull Spot" iconFile="Data/icons/temporal_curtain.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="savespot" DisplayName="Start Save Spot" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="savespot" DisplayName="Start Save Spot" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
-          <MarkerCategory name="bandit_trio" DisplayName="Bandit Trio">
-            <MarkerCategory name="portal" DisplayName="Portal Locations" />
-            <MarkerCategory name="stack" DisplayName="Stacking Locations" />
+          <MarkerCategory name="bandit_trio" DisplayName="Bandit Trio (TODO)">
+            <MarkerCategory name="stack" DisplayName="Stacking Locations (TODO)" />
           </MarkerCategory>
           <MarkerCategory name="pre_matthias" DisplayName="Pre Matthias">
             <MarkerCategory name="groups" DisplayName="Add Group Spots" alpha="0.75" fadeNear="4000" fadeFar="4100">
               <MarkerCategory name="group2" DisplayName="Matthias Pre Add Group 2" iconFile="Data/icons/group2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
               <MarkerCategory name="group3" DisplayName="Matthias Pre Add Group 3" iconFile="Data/icons/group3.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
             </MarkerCategory>
+              <MarkerCategory name="savespot" DisplayName="Start Save Spot" iconFile="Data/icons/stack-here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            </MarkerCategory>
+            <MarkerCategory name="matthias" DisplayName="Matthias Gabriel (TODO)">
+              <MarkerCategory name="portal" DisplayName="Portal Locations (TODO)" />
+              <MarkerCategory name="cc_location" DisplayName="CC Location (TODO)" />
+            </MarkerCategory>
           </MarkerCategory>
-          <MarkerCategory name="matthias" DisplayName="Matthias Gabriel">
-            <MarkerCategory name="portal" DisplayName="Portal Locations" />
-            <MarkerCategory name="cc_location" DisplayName="CC Location" />
-          </MarkerCategory>
-        </MarkerCategory>
-        <!-- Wing 1 -->
+          <!-- Wing 1 -->
         <MarkerCategory name="w1" DisplayName="Wing 1">
           <MarkerCategory name="pre_vg" DisplayName="Pre Vale Guardian">
             <MarkerCategory name="bot" DisplayName="Bottom Guardian" iconFile="Data/icons/bot.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
             <MarkerCategory name="top" DisplayName="Top Guardian" iconFile="Data/icons/top.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
-          <MarkerCategory name="vg" DisplayName="Vale Guardian">
-            <MarkerCategory name="boon_stack" DisplayName="Boon Stacking Locations" />
+          <MarkerCategory name="vg" DisplayName="Vale Guardian (TODO)">
+            <MarkerCategory name="boon_stack" DisplayName="Boon Stacking Locations (TODO)" />
+            <MarkerCategory name="split_phase" DisplayName="Split Phase" iconFile="Data/icons/attack-here.png" iconSize="8" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
           <MarkerCategory name="spiritwoods" DisplayName="Spiritwoods">
-            <MarkerCategory name="portal" DisplayName="Portal Locations" />
-            <MarkerCategory name="buttons" DisplayName="Buttons">
-              <MarkerCategory name="far" DisplayName="Far Button" iconFile="Data/icons/portal_exe.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="stairs" DisplayName="Under Stairs Button" iconFile="Data/icons/spread-2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="skip" DisplayName="Jump Down Button (Skip)" iconFile="Data/icons/spread-1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
             <MarkerCategory name="champ_room" DisplayName="Champion Room">
-              <MarkerCategory name="bl" DisplayName="Bottom Left Area" iconFile="Data/icons/bl.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="tl" DisplayName="Top Left Area" iconFile="Data/icons/tl.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="br" DisplayName="Bottom Right Area" iconFile="Data/icons/br.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="tr" DisplayName="Top Right Area" iconFile="Data/icons/tr.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="ignore" DisplayName="2 Add Ignore" iconFile="Data/icons/ignore_add_group.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+              <MarkerCategory name="spread" DisplayName="Spread" iconFile="Data/icons/spread-1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+              <MarkerCategory name="ignore" DisplayName="Ignore Adds" iconFile="Data/icons/ignore_add_group.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
             </MarkerCategory>
-            <MarkerCategory name="cemetery" DisplayName="Cemetery" />
+            <MarkerCategory name="cemetery" DisplayName="Cemetery">
+              <MarkerCategory name="buttons" DisplayName="Buttons" iconFile="Data/icons/bridge.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            </MarkerCategory>
           </MarkerCategory>
           <MarkerCategory name="gorseval" DisplayName="Gorseval the Multifarious">
-            <MarkerCategory name="split_4way" DisplayName="4-Way Split" />
-            <MarkerCategory name="spread4" DisplayName="Gorseval Spread 4" iconFile="Data/icons/spread-4.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="split_4way" DisplayName="4-Way Split" iconFile="Data/icons/spread-1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
           <MarkerCategory name="pre_sabetha" DisplayName="Pre Sabetha">
-            <MarkerCategory name="area" DisplayName="Areas" alpha="0.75" fadeNear="4000" fadeFar="4100">
-              <MarkerCategory name="1" DisplayName="Area 1" iconFile="Data/icons/1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="2" DisplayName="Area 2" iconFile="Data/icons/2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="3" DisplayName="Area 3" iconFile="Data/icons/3.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="4" DisplayName="Area 4" iconFile="Data/icons/4.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="5" DisplayName="Area 5" iconFile="Data/icons/5.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
-            <MarkerCategory name="sapper" DisplayName="Sapper Pulls" alpha="0.75" fadeNear="4000" fadeFar="4100">
-              <MarkerCategory name="arrow" DisplayName="Sapper Pull Spot 1" iconFile="Data/markers/arrow.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="circle" DisplayName="Sapper Pull Spot 2" iconFile="Data/markers/circle.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="heart" DisplayName="Sapper Pull Spot 3" iconFile="Data/markers/heart.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-              <MarkerCategory name="square" DisplayName="Sapper Pull Spot 4" iconFile="Data/markers/square.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            </MarkerCategory>
-            <MarkerCategory name="hillpull" DisplayName="Hill Pull Spot" iconFile="Data/icons/Temporal_Curtain.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-            <MarkerCategory name="blink" DisplayName="Stairs Blink Spot" iconFile="Data/icons/blink.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-          </MarkerCategory>
-          <MarkerCategory name="sabetha" DisplayName="Sabetha the Saboteur">
-            <MarkerCategory name="cannon_markers" DisplayName="Cannon Markers" />
-            <MarkerCategory name="safe_dps" DisplayName="Safe Spot for DPS" />
-            <MarkerCategory name="north" DisplayName="North Cannon" iconFile="Data/markers/arrow.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="area" DisplayName="Areas" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="portals" DisplayName="Portals" iconFile="Data/icons/portal-entrance.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+            <MarkerCategory name="pull_spots" DisplayName="Pull Spots" iconFile="Data/icons/Temporal_Curtain.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
           </MarkerCategory>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
   <POIs>
+    <!-- Wing 3: Xera - Buttons (Right Platform) -->
+    <POI MapID="1156" xpos="-132.7199" ypos="512.7487" zpos="-99.38586" type="sofx.sub2.p2.w3.xera.buttons" tip-name="LeeeX - Circle" GUID="X2wJqAuKVESf1G0y0VQiiA==" />
+    <!-- Wing 7: Gate & Pre-Djinns -->
+    <POI MapID="1323" xpos="-4.101289" ypos="2.621272" zpos="-243.729202" type="sofx.sub2.p2.w7.gate_pre_djinns.targets" iconFile="Data/icons/attack-here.png" iconSize="4" heightOffset="3.0" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="425a77c4-e8cc-44af-a763-37b3ffc876d8" />
+        <POI MapID="1323" xpos="77.684555" ypos="18.732607" zpos="-52.834835" type="sofx.sub2.p2.w7.gate_pre_djinns.split" GUID="98618b02-af18-42e2-bd99-07bda523bee6" />
+    <POI MapID="1323" xpos="-6.909446" ypos="2.622864" zpos="-244.316971" type="sofx.sub2.p2.w7.gate_pre_djinns.targets" GUID="f8a07838-482e-4ea9-b399-56177daad08e" />
+    <POI MapID="1323" xpos="58.973709" ypos="2.814057" zpos="-257.43808" type="sofx.sub2.p2.w7.gate_pre_djinns.targets" GUID="4d23e42e-dd64-4919-a1f4-14323756b95d" />
     <!-- Wing 7: QTP - Pylon Locations -->
-    <POI MapID="1323" xpos="41.29883" ypos="16.81203" zpos="301.4754" type="sofx.sub2.p2.w7.qadim2.pylon_locations" iconFile="Data/icons/north_pylon.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-    <POI MapID="1323" xpos="2.32585" ypos="16.81302" zpos="233.2349" type="sofx.sub2.p2.w7.qadim2.pylon_locations" iconFile="Data/icons/west_pylon.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-    <POI MapID="1323" xpos="81.40433" ypos="16.81204" zpos="233.1041" type="sofx.sub2.p2.w7.qadim2.pylon_locations" iconFile="Data/icons/east_pylon.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+    <POI MapID="1323" xpos="41.29883" ypos="16.81203" zpos="301.4754" type="sofx.sub2.p2.w7.qadim2.pylon_locations" iconFile="Data/icons/north_pylon.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="6085ef3e-2eeb-4c02-a1bf-b2bb2e97d8bf" />
+    <POI MapID="1323" xpos="2.32585" ypos="16.81302" zpos="233.2349" type="sofx.sub2.p2.w7.qadim2.pylon_locations" iconFile="Data/icons/west_pylon.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="9df2e2d4-9d7a-4b44-b602-c8d258ce1549" />
+    <POI MapID="1323" xpos="81.40433" ypos="16.81204" zpos="233.1041" type="sofx.sub2.p2.w7.qadim2.pylon_locations" iconFile="Data/icons/east_pylon.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="a28b7f27-3df0-4d7d-a984-5de96917625c" />
     <!-- Wing 8: Ura - DPS Stack Position -->
-    <POI MapID="1564" xpos="155.048889" ypos="270.083099" zpos="224.609375" type="sofx.sub2.p2.w8.ura.dps_stack" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
-    <POI MapID="1564" xpos="-268.4625" ypos="138.5165" zpos="332.2336" type="sofx.sub2.p2.w8.decima.nm_spread_stack.arrow" GUID="ivTLqi7GuEqeafJpsqs1sg==" />
+    <POI MapID="1564" xpos="155.048889" ypos="270.083099" zpos="224.609375" type="sofx.sub2.p2.w8.ura.dps_stack" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="4f070fdb-fa9c-42ea-9f2f-e2c18428ed13" />
+    <!-- Wing 8: Ura - CM Stack (below 70%) -->
+    <POI MapID="1564" xpos="140.026459" ypos="240.403778" zpos="269.928894" type="sofx.sub2.p2.w8.ura.cm_stack_below70" alpha="0.75" fadeNear="4000" fadeFar="4100" tip-name="Ura CM Stack (below 70%)" GUID="903ccb1a-ca45-4a09-898d-67b7a73bc5b1" />
+    <!-- Wing 8: Ura - CM Toxic Geyser Spawns Phase 1 -->
+    <POI MapID="1564" xpos="196.737" ypos="269.771" zpos="247.251" GUID="on7lPQGWxEyQBNrWgHKazg==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/1.png" />
+    <POI MapID="1564" xpos="181.636" ypos="269.771" zpos="276.954" GUID="Kz6Vj8ngOEWDmuX+DzuLgA==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/2.png" />
+    <POI MapID="1564" xpos="193.88" ypos="269.771" zpos="219.206" GUID="9IdfFb62lUScvXjaio8J4A==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/3.png" />
+    <POI MapID="1564" xpos="183.058" ypos="269.771" zpos="235.223" GUID="uUZIRVHl9Uuzmmdr6B9tIQ==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/4.png" />
+    <POI MapID="1564" xpos="165.246" ypos="269.771" zpos="253.157" GUID="PF4APWBMi0qN6W2dUWahZg==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/5.png" />
+    <POI MapID="1564" xpos="158.04" ypos="269.771" zpos="280.916" GUID="DwpUQzfAfU6EqtaeI+vdUQ==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/6.png" />
+    <POI MapID="1564" xpos="178.848" ypos="269.771" zpos="202.34" GUID="ZKAacWLKb0usGewnEAUV/A==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/7.png" />
+    <POI MapID="1564" xpos="161.719" ypos="269.771" zpos="228.768" GUID="23Z/C0F1D0SFVu75l35b5Q==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/8.png" />
+    <POI MapID="1564" xpos="145.962" ypos="269.771" zpos="259.4" GUID="rXx+mNb/l0W2gbEq7RFfBA==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/9.png" />
+    <POI MapID="1564" xpos="162.642" ypos="269.771" zpos="200.384" GUID="7J8Gfm+lEEyprHJNJudDTg==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/10.png" />
+    <POI MapID="1564" xpos="145.578" ypos="269.771" zpos="228.939" GUID="1wIffqi3PUe9UYI6AmVfCw==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/11.png" />
+    <POI MapID="1564" xpos="122.406" ypos="269.771" zpos="249.628" GUID="n8KiwIMOl0aWriaHIUMdEg==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/12.png" />
+    <POI MapID="1564" xpos="136.756" ypos="269.771" zpos="199.693" GUID="Ba6djDvPZkS+yTUpeGMmGw==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/13.png" />
+    <POI MapID="1564" xpos="109.508" ypos="269.771" zpos="218.631" GUID="ccmtaRWxrkSV2p+mG87c1w==" type="sofx.sub2.p2.w8.ura.cm.toxic_geysers" iconFile="Data/icons/numbers/14.png" />
+    <!-- Wing 8: Greer - DPS Stack -->
+    <POI MapID="1564" xpos="329.771881" ypos="-156.353119" zpos="77.597984" type="sofx.sub2.p2.w8.greer.dps_stack" alpha="0.75" fadeNear="4000" fadeFar="4100" tip-name="Greer DPS Stack" GUID="a54c05b9-90e1-4a7e-aaed-767bab587b77" />
+    <POI MapID="1564" xpos="335.080109" ypos="-149.373764" zpos="77.645233" type="sofx.sub2.p2.w8.greer.attack_here" alpha="0.75" fadeNear="4000" fadeFar="4100" tip-name="Greer Attack Here" GUID="8bc89c80-ebe9-498a-bed6-a584ccfb1eb0" />
+    <POI MapID="1564" xpos="-268.4625" ypos="138.5165" zpos="332.2336" type="sofx.sub2.p2.w8.decima.nm.arrow_bait" GUID="ivTLqi7GuEqeafJpsqs1sg==" />
     <POI MapID="1323" xpos="-304.627" ypos="57.74328" zpos="86.60883" type="sofx.sub2.p2.w7.sabir.cm_spread_stack" GUID="o0j1MBkVAU2aax5KTeFQ7A==" />
     <POI MapID="1323" xpos="-327.4365" ypos="101.6581" zpos="53.807" type="sofx.sub2.p2.w7.sabir.cm_spread_stack" GUID="8E1yDFQREEq9VzMj45Oaow==" />
-    <POI MapID="1323" xpos="388.7085" ypos="7.752968" zpos="-20.65601" type="sofx.sub2.p2.w7.adina.portal.purplecat2" GUID="vLPteLfdRUOYhmD/IXbC0g==" />
-    <POI MapID="1323" xpos="386.058" ypos="15.51022" zpos="-47.37357" type="sofx.sub2.p2.w7.adina.start_pillar.1" GUID="kVuzNwJ210+WNgoknL8Dqw==" />
-    <POI MapID="1323" xpos="390.6926" ypos="15.51044" zpos="-36.06197" type="sofx.sub2.p2.w7.adina.start_pillar.2" GUID="jFnpfmW9akGAPQ7VlkeKIw==" />
-    <POI MapID="1323" xpos="378.6453" ypos="15.51022" zpos="-26.11702" type="sofx.sub2.p2.w7.adina.start_pillar.3" GUID="Qxx6sZR9eU6f5JGhcE1gwg==" />
-    <POI MapID="1323" xpos="366.4475" ypos="15.51025" zpos="-36.016" type="sofx.sub2.p2.w7.adina.start_pillar.4" GUID="PQ7nq0NDKUGQvyBJ1xX7og==" />
-    <POI MapID="1323" xpos="371.2949" ypos="15.5104" zpos="-47.23648" type="sofx.sub2.p2.w7.adina.start_pillar.5" GUID="95q9JKAsbU6lxqsBuKZgZQ==" />
+    <!-- Wing 7: Cardinal Sabir - Portals -->
+    <POI MapID="1323" xpos="-310.0085" ypos="34.43758" zpos="25.08041" type="sofx.sub2.p2.w7.sabir.portals" GUID="aef88944-550d-4e5e-8640-05a1e387773a" />
+    <POI MapID="1323" xpos="-282.0564" ypos="57.74328" zpos="84.00129" type="sofx.sub2.p2.w7.sabir.portals" GUID="9e0d0581-698b-4231-91d0-e83201d555bb" />
+    <POI MapID="1323" xpos="-323.4976" ypos="51.83863" zpos="82.98508" type="sofx.sub2.p2.w7.sabir.portals" GUID="c36957d7-82ae-4556-b16c-77380794ca4b" />
+    <POI MapID="1323" xpos="-337.2993" ypos="101.6581" zpos="56.83251" type="sofx.sub2.p2.w7.sabir.portals" GUID="e8b805b3-2c17-45d2-afdc-cd70544714c4" />
+    <POI MapID="1323" xpos="-324.5811" ypos="101.6581" zpos="76.85822" type="sofx.sub2.p2.w7.sabir.portals" GUID="fa2b667f-e2a3-43fb-b149-580d57931b79" />
+    <POI MapID="1323" xpos="388.7085" ypos="7.752968" zpos="-20.65601" type="sofx.sub2.p2.w7.adina.hands" GUID="vLPteLfdRUOYhmD/IXbC0g==" />
+    <POI MapID="1323" xpos="386.058" ypos="15.51022" zpos="-47.37357" type="sofx.sub2.p2.w7.adina.start_pillar" iconFile="Data/icons/1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="kVuzNwJ210+WNgoknL8Dqw==" />
+    <POI MapID="1323" xpos="390.6926" ypos="15.51044" zpos="-36.06197" type="sofx.sub2.p2.w7.adina.start_pillar" iconFile="Data/icons/2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="jFnpfmW9akGAPQ7VlkeKIw==" />
+    <POI MapID="1323" xpos="378.6453" ypos="15.51022" zpos="-26.11702" type="sofx.sub2.p2.w7.adina.start_pillar" iconFile="Data/icons/3.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="Qxx6sZR9eU6f5JGhcE1gwg==" />
+    <POI MapID="1323" xpos="366.4475" ypos="15.51025" zpos="-36.016" type="sofx.sub2.p2.w7.adina.start_pillar" iconFile="Data/icons/4.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="PQ7nq0NDKUGQvyBJ1xX7og==" />
+    <POI MapID="1323" xpos="371.2949" ypos="15.5104" zpos="-47.23648" type="sofx.sub2.p2.w7.adina.start_pillar" iconFile="Data/icons/5.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="95q9JKAsbU6lxqsBuKZgZQ==" />
     <POI MapID="1323" xpos="378.6595" ypos="7.752972" zpos="-23.97168" type="sofx.sub2.p2.w7.adina.slashspots" GUID="sx9sSdAxvkOSN1G+cq4qjA==" />
-    <POI MapID="1323" xpos="79.94303" ypos="16.81204" zpos="256.5329" type="sofx.sub2.p2.w7.qadim2.flame_drops" iconFile="Data/icons/bluecat_2.png" GUID="49q+XnXS3kCxdJ9TNVWXmA==" />
-    <POI MapID="1323" xpos="61.21109" ypos="16.81203" zpos="222.8706" type="sofx.sub2.p2.w7.qadim2.flame_drops" iconFile="Data/icons/bluecat_1.png" GUID="r8UedZFi306uaJuQXXm1iQ==" />
-    <POI MapID="1264" xpos="-165.1678" ypos="32.5777" zpos="11.99999" type="sofx.sub2.p2.w5.river.bomber.bomber" GUID="miE8Djxtv0e5ICyLrOa5Og==" />
-    <POI MapID="1264" xpos="-144.6456" ypos="40.21846" zpos="26.48773" type="sofx.sub2.p2.w5.river.enervator.enervator" GUID="Qso9ptEGX0KAC6TA4oxO3w==" />
-    <POI MapID="1264" xpos="-92.32303" ypos="50.9305" zpos="41.87321" type="sofx.sub2.p2.w5.river.bomber.l_bomber" GUID="E0PE57VhR0mCgYHdRd6YTQ==" />
-    <POI MapID="1264" xpos="-90.59736" ypos="50.47903" zpos="21.43929" type="sofx.sub2.p2.w5.river.bomber.r_bomber" GUID="as5vj6It6EarAI7l9Ixehw==" />
-    <POI MapID="1264" xpos="-59.99774" ypos="53.69263" zpos="20.03523" type="sofx.sub2.p2.w5.river.bomber.bomber" GUID="o4hMFsOvv0CYet+gz3rorQ==" />
-    <POI MapID="1264" xpos="-62.31235" ypos="53.68891" zpos="24.71676" type="sofx.sub2.p2.w5.river.enervator.enervator" GUID="ML1Sq9peVkmXg4rTVFz1nw==" />
-    <POI MapID="1264" xpos="-57.07114" ypos="53.62606" zpos="17.53742" type="sofx.sub2.p2.w5.river.portal.portalentre" GUID="htOgwDF3oUKPOMdGHncFyQ==" />
-    <POI MapID="1264" xpos="-1.659717" ypos="36.15274" zpos="-85.01092" type="sofx.sub2.p2.w5.river.portal.portalexe" GUID="cYJbh5WWXEuuifaTnJrPig==" />
-    <POI MapID="1264" xpos="23.21319" ypos="48.69776" zpos="-101.0275" type="sofx.sub2.p2.w5.river.enervator.enervator" GUID="NAkKV/RxlUS9Na2h78OR/A==" />
-    <POI MapID="1264" xpos="12.79135" ypos="44.48999" zpos="-111.8443" type="sofx.sub2.p2.w5.river.bomber.bomber" GUID="NIaEpqNmxE6hiL6Nckzh3g==" />
-    <POI MapID="1264" xpos="28.75458" ypos="53.92401" zpos="-112.9772" type="sofx.sub2.p2.w5.river.bomber.bomber" GUID="JSNvudSH70++b+aORf04mg==" />
-    <POI MapID="1264" xpos="57.63312" ypos="73.48704" zpos="-87.66115" type="sofx.sub2.p2.w5.river.bomber.r_bomber" GUID="CiQAzwd87k2V224RdSP+MA==" />
-    <POI MapID="1264" xpos="70.12066" ypos="76.61692" zpos="-102.5857" type="sofx.sub2.p2.w5.river.bomber.l_bomber" GUID="cIbPzVscu0mqzjBHa1bZbA==" />
-    <POI MapID="1264" xpos="79.70068" ypos="89.71008" zpos="-55.69574" type="sofx.sub2.p2.w5.river.bomber.bomber" GUID="Mw6YEf2uv0yvLj2TE/tiIQ==" />
-    <POI MapID="1264" xpos="98.10509" ypos="98.80179" zpos="-46.08471" type="sofx.sub2.p2.w5.river.bomber.bomber" GUID="94dZHMBZPEWzNRrYRigs/A==" />
-    <POI MapID="1264" xpos="98.16283" ypos="100.6268" zpos="-41.34937" type="sofx.sub2.p2.w5.river.portal.portalentre" GUID="fqqc0K2nIU67CkpY/LrSPQ==" />
-    <POI MapID="1264" xpos="106.2415" ypos="122.8644" zpos="2.338002" type="sofx.sub2.p2.w5.river.portal.portalexe" GUID="0Z6oYjZHQUm14A6KTOMpxg==" />
-    <POI MapID="1264" xpos="103.8473" ypos="120.0085" zpos="-2.167922" type="sofx.sub2.p2.w5.river.enervator.enervator" GUID="5iT0Ihl8MUWyFXPJ6885+w==" />
-    <POI MapID="1264" xpos="-156.912" ypos="35.46059" zpos="13.8057" type="sofx.sub2.p2.w5.river.blink" GUID="SBWFerpf3EyNoP9yTkWldw==" />
-    <POI MapID="1264" xpos="33.08755" ypos="57.32499" zpos="-112.0686" type="sofx.sub2.p2.w5.river.blink" GUID="hIPqm6NwmkOIfwililYUZw==" />
-    <POI MapID="1264" xpos="140.4663" ypos="112.014" zpos="206.0468" type="sofx.sub2.p2.w5.broken_king.b_arrow" GUID="3myS6gey6EGUzvAUyGb9Lw==" />
-    <POI MapID="1264" xpos="133.5196" ypos="112.1416" zpos="189.6375" type="sofx.sub2.p2.w5.broken_king.b_circle" GUID="x4Ca92E5/UuMAXi4WLAxjA==" />
-    <POI MapID="1264" xpos="117.4172" ypos="112.5929" zpos="183.7946" type="sofx.sub2.p2.w5.broken_king.b_heart" GUID="wKsTEt+a60i6IgGqOb58pg==" />
-    <POI MapID="1264" xpos="102.1863" ypos="111.4936" zpos="190.4315" type="sofx.sub2.p2.w5.broken_king.b_square" GUID="R7f3fVJz/0+jRXJClKY6VA==" />
-    <POI MapID="1264" xpos="96.29296" ypos="110.8221" zpos="205.8397" type="sofx.sub2.p2.w5.broken_king.b_star" GUID="bKsIoqyCokeVbpibOe3+Zg==" />
-    <POI MapID="1264" xpos="103.0225" ypos="110.996" zpos="221.3131" type="sofx.sub2.p2.w5.broken_king.b_triangle" GUID="L3IH//3TIk+ELq/rH9OXWg==" />
-    <POI MapID="1264" xpos="118.5208" ypos="112.0921" zpos="227.2459" type="sofx.sub2.p2.w5.broken_king.b_spiral" GUID="JixEa1H+KEOSUr/td0kmEw==" />
-    <POI MapID="1264" xpos="134.6127" ypos="112.1504" zpos="220.1936" type="sofx.sub2.p2.w5.broken_king.b_cross" GUID="O83LfFt0gEO75o7Bw//tNQ==" />
+    <POI MapID="1323" xpos="61.21109" ypos="16.81203" zpos="222.8706" type="sofx.sub2.p2.w7.qadim2.flame_drops" iconFile="Data/icons/spread-1.png" GUID="r8UedZFi306uaJuQXXm1iQ==" />
+    <POI MapID="1323" xpos="79.94303" ypos="16.81204" zpos="256.5329" type="sofx.sub2.p2.w7.qadim2.flame_drops" iconFile="Data/icons/spread-2.png" GUID="49q+XnXS3kCxdJ9TNVWXmA==" />
+    <!-- Wing 5: Soulless Horror -->
+    <POI MapID="1264" xpos="-281.791016" ypos="20.762527" zpos="13.617052" type="sofx.sub2.p2.w5.sh.tanking" GUID="f7b8ccc2-17cd-4dc6-8ac7-5935ab1b57e7" />
+    <POI MapID="1264" xpos="-165.1678" ypos="32.5777" zpos="11.99999" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="miE8Djxtv0e5ICyLrOa5Og==" />
+    <POI MapID="1264" xpos="-144.6456" ypos="40.21846" zpos="26.48773" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="Qso9ptEGX0KAC6TA4oxO3w==" />
+    <POI MapID="1264" xpos="-92.32303" ypos="50.9305" zpos="41.87321" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="E0PE57VhR0mCgYHdRd6YTQ==" />
+    <POI MapID="1264" xpos="-90.59736" ypos="50.47903" zpos="21.43929" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="as5vj6It6EarAI7l9Ixehw==" />
+    <POI MapID="1264" xpos="-59.99774" ypos="53.69263" zpos="20.03523" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="o4hMFsOvv0CYet+gz3rorQ==" />
+    <POI MapID="1264" xpos="-62.31235" ypos="53.68891" zpos="24.71676" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="ML1Sq9peVkmXg4rTVFz1nw==" />
+    <POI MapID="1264" xpos="23.21319" ypos="48.69776" zpos="-101.0275" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="NAkKV/RxlUS9Na2h78OR/A==" />
+    <POI MapID="1264" xpos="12.79135" ypos="44.48999" zpos="-111.8443" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="NIaEpqNmxE6hiL6Nckzh3g==" />
+    <POI MapID="1264" xpos="28.75458" ypos="53.92401" zpos="-112.9772" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="JSNvudSH70++b+aORf04mg==" />
+    <POI MapID="1264" xpos="57.63312" ypos="73.48704" zpos="-87.66115" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="CiQAzwd87k2V224RdSP+MA==" />
+    <POI MapID="1264" xpos="70.12066" ypos="76.61692" zpos="-102.5857" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="cIbPzVscu0mqzjBHa1bZbA==" />
+    <POI MapID="1264" xpos="79.70068" ypos="89.71008" zpos="-55.69574" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="Mw6YEf2uv0yvLj2TE/tiIQ==" />
+    <POI MapID="1264" xpos="98.10509" ypos="98.80179" zpos="-46.08471" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="94dZHMBZPEWzNRrYRigs/A==" />
+    <POI MapID="1264" xpos="103.8473" ypos="120.0085" zpos="-2.167922" type="sofx.sub2.p2.w5.river.enemy_spawns" GUID="5iT0Ihl8MUWyFXPJ6885+w==" />
+    <POI MapID="1264" xpos="140.4663" ypos="112.014" zpos="206.0468" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/arrow.png" GUID="3myS6gey6EGUzvAUyGb9Lw==" />
+    <POI MapID="1264" xpos="133.5196" ypos="112.1416" zpos="189.6375" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/circle.png" GUID="x4Ca92E5/UuMAXi4WLAxjA==" />
+    <POI MapID="1264" xpos="117.4172" ypos="112.5929" zpos="183.7946" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/heart.png" GUID="wKsTEt+a60i6IgGqOb58pg==" />
+    <POI MapID="1264" xpos="102.1863" ypos="111.4936" zpos="190.4315" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/square.png" GUID="R7f3fVJz/0+jRXJClKY6VA==" />
+    <POI MapID="1264" xpos="96.29296" ypos="110.8221" zpos="205.8397" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/star.png" GUID="bKsIoqyCokeVbpibOe3+Zg==" />
+    <POI MapID="1264" xpos="103.0225" ypos="110.996" zpos="221.3131" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/triangle.png" GUID="L3IH//3TIk+ELq/rH9OXWg==" />
+    <POI MapID="1264" xpos="118.5208" ypos="112.0921" zpos="227.2459" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/spiral.png" GUID="JixEa1H+KEOSUr/td0kmEw==" />
+    <POI MapID="1264" xpos="134.6127" ypos="112.1504" zpos="220.1936" type="sofx.sub2.p2.w5.broken_king.spread" iconFile="Data/markers/cross.png" GUID="O83LfFt0gEO75o7Bw//tNQ==" />
     <POI MapID="1149" xpos="204.802" ypos="1.136077" zpos="-4.726551" type="sofx.sub2.p2.w2.slothasor.mesmerpull" GUID="2u1Wwb04CkKmCNPPGkhpdw==" />
     <POI MapID="1149" xpos="217.1153" ypos="2.205054" zpos="10.80138" type="sofx.sub2.p2.w2.slothasor.savespot" GUID="UBDlQRv2VESQZUyWWcxaVw==" />
     <POI MapID="1149" xpos="-32.44872" ypos="104.5635" zpos="31.1044" type="sofx.sub2.p2.w2.pre_matthias.groups.group2" GUID="KtO3crlynUClh/Ycir7tTw==" />
@@ -288,50 +270,59 @@
     <POI MapID="1149" xpos="-106.1367" ypos="131.7077" zpos="143.982" type="sofx.sub2.p2.w2.pre_matthias.savespot" GUID="hJOCUfMw7UO4x6JdKr4Bkg==" />
     <POI MapID="1062" xpos="-118.9631" ypos="47.40569" zpos="-671.3871" type="sofx.sub2.p2.w1.pre_vg.bot" GUID="+u6Yrn8ew0a8if1fBmAkiQ==" />
     <POI MapID="1062" xpos="-120.5905" ypos="55.75663" zpos="-590.5786" type="sofx.sub2.p2.w1.pre_vg.top" GUID="+e+bMssqcky9FLG0al1L5g==" />
-    <POI MapID="1062" xpos="-103.178" ypos="45.45148" zpos="-201.8431" type="sofx.sub2.p2.w1.spiritwoods.champ_room.tl" GUID="QAGho/8QgU6umXo8Bho6tg==" />
-    <POI MapID="1062" xpos="-103.6094" ypos="45.66049" zpos="-233.9608" type="sofx.sub2.p2.w1.spiritwoods.champ_room.bl" GUID="06D+pLmVvE6Km8A+TcEu4A==" />
-    <POI MapID="1062" xpos="-55.44809" ypos="43.0433" zpos="-202.8601" type="sofx.sub2.p2.w1.spiritwoods.champ_room.tr" GUID="xHLhvV/kKkmp6SFBuD27iA==" />
-    <POI MapID="1062" xpos="-65.30492" ypos="43.89675" zpos="-238.9682" type="sofx.sub2.p2.w1.spiritwoods.champ_room.br" GUID="f0j4di3U2E6/ggt2CffD6Q==" />
+    <POI MapID="1062" xpos="-151.232483" ypos="64.0" zpos="-507.575043" type="sofx.sub2.p2.w1.vg.split_phase" GUID="a1b2c301-0001-0001-0001-000000000007" />
+    <POI MapID="1062" xpos="-103.178" ypos="45.45148" zpos="-201.8431" type="sofx.sub2.p2.w1.spiritwoods.champ_room.spread" iconFile="Data/icons/spread-1.png" GUID="QAGho/8QgU6umXo8Bho6tg==" />
+    <POI MapID="1062" xpos="-103.6094" ypos="45.66049" zpos="-233.9608" type="sofx.sub2.p2.w1.spiritwoods.champ_room.spread" iconFile="Data/icons/spread-2.png" GUID="06D+pLmVvE6Km8A+TcEu4A==" />
+    <POI MapID="1062" xpos="-55.44809" ypos="43.0433" zpos="-202.8601" type="sofx.sub2.p2.w1.spiritwoods.champ_room.spread" iconFile="Data/icons/spread-3.png" GUID="xHLhvV/kKkmp6SFBuD27iA==" />
+    <POI MapID="1062" xpos="-65.30492" ypos="43.89675" zpos="-238.9682" type="sofx.sub2.p2.w1.spiritwoods.champ_room.spread" iconFile="Data/icons/spread-4.png" GUID="f0j4di3U2E6/ggt2CffD6Q==" />
     <POI MapID="1062" xpos="-56.21374" ypos="48.61578" zpos="-229.7827" type="sofx.sub2.p2.w1.spiritwoods.champ_room.ignore" GUID="gs7gvBoRcUiMMac0YH8pZA==" />
-    <POI MapID="1062" xpos="-153.9321" ypos="74.11672" zpos="-85.21988" type="sofx.sub2.p2.w1.spiritwoods.buttons.blink" GUID="INCxoTwnxkaU0p6dsQntRA==" />
-    <POI MapID="1062" xpos="-159.807" ypos="70.89153" zpos="-142.4506" type="sofx.sub2.p2.w1.spiritwoods.buttons.buttons1.bridge" GUID="wFTpUwZ9pE6PMLnKx8bEOg==" />
-    <POI MapID="1062" xpos="-106.5702" ypos="61.11558" zpos="-166.8758" type="sofx.sub2.p2.w1.spiritwoods.buttons.buttons1.graveyard" GUID="veB3joqIcU6ZkCNitaRBBQ==" />
-    <POI MapID="1062" xpos="-150.8269" ypos="58.5661" zpos="-65.05222" type="sofx.sub2.p2.w1.spiritwoods.buttons.buttons1.under_stairs" GUID="u7dAkoioeUKypnPJ5frK0A==" />
-    <POI MapID="1062" xpos="-145.5676" ypos="75.67654" zpos="-92.23441" type="sofx.sub2.p2.w1.spiritwoods.buttons.buttons1.jumpingP" GUID="K6+X69mL3kWmgHQH9o0pxA==" />
-    <POI MapID="1062" xpos="-102.4904" ypos="72.90751" zpos="-80.05264" type="sofx.sub2.p2.w1.spiritwoods.buttons.buttons1.pavillion" GUID="CMosHCaUUkSSNnABnooFUQ==" />
-    <POI MapID="1062" xpos="-97.16322" ypos="80.33186" zpos="-93.16884" type="sofx.sub2.p2.w1.spiritwoods.buttons.buttons1.jp_button" GUID="d5lZmPtlIUaWF6eUA+dC3w==" />
-    <POI MapID="1062" xpos="-84.4239" ypos="50.97092" zpos="-111.4006" type="sofx.sub2.p2.w1.spiritwoods.buttons.blink2" GUID="B5tDbdN2FkiUodA/x6eOmA==" />
-    <POI MapID="1062" xpos="22.07089" ypos="50.21838" zpos="-134.6694" type="sofx.sub2.p2.w1.gorseval.spread4" GUID="jq8bA7u63EunPV2BmetB1A==" />
-    <POI MapID="1062" xpos="26.65674" ypos="36.33757" zpos="13.76216" type="sofx.sub2.p2.w1.pre_sabetha.area.1" GUID="fqgUsFqezka0rdEQGSgsiw==" />
-    <POI MapID="1062" xpos="-2.386857" ypos="30.56239" zpos="31.8173" type="sofx.sub2.p2.w1.pre_sabetha.area.2" GUID="9BPZMYySL0alwcN+p4OvYw==" />
-    <POI MapID="1062" xpos="6.542336" ypos="30.70836" zpos="70.07359" type="sofx.sub2.p2.w1.pre_sabetha.area.3" GUID="R50ga81QFkCcWJ30xm4kQA==" />
-    <POI MapID="1062" xpos="24.476" ypos="29.91187" zpos="61.03863" type="sofx.sub2.p2.w1.pre_sabetha.area.5" GUID="s5TKn5R3LUqoPWMJiRMeyQ==" />
-    <POI MapID="1062" xpos="46.20602" ypos="30.81204" zpos="79.97112" type="sofx.sub2.p2.w1.pre_sabetha.area.4" GUID="6vr0UxyZXUGULS9a2MZMuw==" />
-    <POI MapID="1062" xpos="-5.373762" ypos="31.09079" zpos="74.96223" type="sofx.sub2.p2.w1.pre_sabetha.sapper.arrow" GUID="Q54owJYcf0OLCmuEs3sjpw==" />
-    <POI MapID="1062" xpos="46.72816" ypos="31.59314" zpos="86.46928" type="sofx.sub2.p2.w1.pre_sabetha.sapper.circle" GUID="hJ2Rmu7NbUmoutseMlTGdQ==" />
-    <POI MapID="1062" xpos="9.871985" ypos="48.86593" zpos="124.7132" type="sofx.sub2.p2.w1.pre_sabetha.blink" GUID="NUVGdaOiI0e6vzshRBkAcQ==" />
-    <POI MapID="1062" xpos="-16.75281" ypos="68.28352" zpos="230.3571" type="sofx.sub2.p2.w1.pre_sabetha.sapper.heart" GUID="Z1q+DP/zUUiHMoNZxRHb0Q==" />
-    <POI MapID="1062" xpos="-2.234435" ypos="68.80733" zpos="222.2892" type="sofx.sub2.p2.w1.pre_sabetha.sapper.square" GUID="Ee+VJT7o5EyZqfRBNskLGg==" />
-    <POI MapID="1062" xpos="-74.45686" ypos="75.6729" zpos="170.7014" type="sofx.sub2.p2.w1.pre_sabetha.hillpull" GUID="Mtdbvmq+mEquYAymmfPrsg==" />
-    <POI MapID="1062" xpos="-126.9668" ypos="62.94447" zpos="111.9354" type="sofx.sub2.p2.w1.sabetha.north" GUID="1mUfpVm3fU+tRLAbYeA0iQ==" />
+    <POI MapID="1062" xpos="-106.5702" ypos="61.11558" zpos="-166.8758" type="sofx.sub2.p2.w1.spiritwoods.cemetery.buttons" iconFile="Data/icons/graveyard.png" GUID="b1c2d301-0001-0001-0001-000000000016" />
+    <POI MapID="1062" xpos="22.07089" ypos="50.21838" zpos="-134.6694" type="sofx.sub2.p2.w1.gorseval.split_4way" GUID="2f4ed56e-9f8e-444a-bc3c-de4a8c423966" />
+    <POI MapID="1062" xpos="26.65674" ypos="36.33757" zpos="13.76216" type="sofx.sub2.p2.w1.pre_sabetha.area" iconFile="Data/icons/1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="fqgUsFqezka0rdEQGSgsiw==" />
+    <POI MapID="1062" xpos="-2.386857" ypos="30.56239" zpos="31.8173" type="sofx.sub2.p2.w1.pre_sabetha.area" iconFile="Data/icons/2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="9BPZMYySL0alwcN+p4OvYw==" />
+    <POI MapID="1062" xpos="6.542336" ypos="30.70836" zpos="70.07359" type="sofx.sub2.p2.w1.pre_sabetha.area" iconFile="Data/icons/3.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="R50ga81QFkCcWJ30xm4kQA==" />
+    <POI MapID="1062" xpos="24.476" ypos="29.91187" zpos="61.03863" type="sofx.sub2.p2.w1.pre_sabetha.area" iconFile="Data/icons/5.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="s5TKn5R3LUqoPWMJiRMeyQ==" />
+    <POI MapID="1062" xpos="46.20602" ypos="30.81204" zpos="79.97112" type="sofx.sub2.p2.w1.pre_sabetha.area" iconFile="Data/icons/4.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="6vr0UxyZXUGULS9a2MZMuw==" />
+    <POI MapID="1062" xpos="-5.373762" ypos="31.09079" zpos="74.96223" type="sofx.sub2.p2.w1.pre_sabetha.pull_spots" GUID="Q54owJYcf0OLCmuEs3sjpw==" />
+    <POI MapID="1062" xpos="46.72816" ypos="31.59314" zpos="86.46928" type="sofx.sub2.p2.w1.pre_sabetha.pull_spots" GUID="hJ2Rmu7NbUmoutseMlTGdQ==" />
+    <POI MapID="1062" xpos="9.871985" ypos="48.86593" zpos="124.7132" type="sofx.sub2.p2.w1.pre_sabetha.portals" GUID="NUVGdaOiI0e6vzshRBkAcQ==" />
+    <POI MapID="1062" xpos="-16.75281" ypos="68.28352" zpos="230.3571" type="sofx.sub2.p2.w1.pre_sabetha.pull_spots" GUID="Z1q+DP/zUUiHMoNZxRHb0Q==" />
+    <POI MapID="1062" xpos="-2.234435" ypos="68.80733" zpos="222.2892" type="sofx.sub2.p2.w1.pre_sabetha.pull_spots" GUID="Ee+VJT7o5EyZqfRBNskLGg==" />
+    <POI MapID="1062" xpos="-74.45686" ypos="75.6729" zpos="170.7014" type="sofx.sub2.p2.w1.pre_sabetha.pull_spots" GUID="Mtdbvmq+mEquYAymmfPrsg==" />
     <POI MapID="1520" xpos="-13.641268" ypos="178.671402" zpos="-119.833946" type="sofx.sub2.p2.soto.tof.mark" GUID="u6G38sIMF0OG4IOnvuldGw==" />
     <POI MapID="1520" xpos="13.763063" ypos="178.671402" zpos="-87.403305" type="sofx.sub2.p2.soto.tof.mark" GUID="NagnB4Ud0USH7L4T5Qgiww==" />
-    <POI MapID="1564" xpos="-263.52478" ypos="138.51651" zpos="322.63623" type="sofx.sub2.p2.w8.decima.nm_dps_stack" GUID="Ejp0EYfBgUKbvXEEuzHCzA==" />
-    <POI MapID="1188" xpos="361.456635" ypos="33.720337" zpos="45.412731" type="sofx.sub2.p2.w4.cairn.stack_locations.1" GUID="f9Xxe5rztky6Qdl0upbUtA==" />
-    <POI MapID="1188" xpos="357.913727" ypos="33.720337" zpos="51.852802" type="sofx.sub2.p2.w4.cairn.stack_locations.2" GUID="QpnBhnTNrUiwEkLluBu89A==" />
-    <POI MapID="1188" xpos="368.62677" ypos="33.720337" zpos="45.579369" type="sofx.sub2.p2.w4.cairn.stack_locations.3" GUID="v/hJYa54MkKo2el7UYNzaQ==" />
+    <POI MapID="1564" xpos="-263.52478" ypos="138.51651" zpos="322.63623" type="sofx.sub2.p2.w8.decima.nm.dps_stack" GUID="Ejp0EYfBgUKbvXEEuzHCzA==" />
+    <POI MapID="1188" xpos="361.456635" ypos="33.720337" zpos="45.412731" type="sofx.sub2.p2.w4.cairn.stack_locations" iconFile="Data/icons/spread-1.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="f9Xxe5rztky6Qdl0upbUtA==" />
+    <POI MapID="1188" xpos="357.913727" ypos="33.720337" zpos="51.852802" type="sofx.sub2.p2.w4.cairn.stack_locations" iconFile="Data/icons/spread-2.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="QpnBhnTNrUiwEkLluBu89A==" />
+    <POI MapID="1188" xpos="368.62677" ypos="33.720337" zpos="45.579369" type="sofx.sub2.p2.w4.cairn.stack_locations" iconFile="Data/icons/spread-3.png" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="v/hJYa54MkKo2el7UYNzaQ==" />
     <POI MapID="1188" xpos="-99.526726" ypos="129.507614" zpos="77.67762" type="sofx.sub2.p2.w4.samarog.cm_tank_spot" GUID="xy5zWfxGgkmgssgayINd0Q==" />
     <POI MapID="1188" xpos="-125.990608" ypos="129.51062" zpos="91.794891" type="sofx.sub2.p2.w4.samarog.cm_split_stack" GUID="nPV/2IaX3km5DUcLQ2Nchw==" />
-    <POI MapID="1188" xpos="-211.083511" ypos="357.717896" zpos="85.411583" type="sofx.sub2.p2.w4.deimos.positions.1" GUID="F3wDrLNgW0yevCWmwqxs6Q==" />
-    <POI MapID="1564" xpos="259.845154" ypos="174.967529" zpos="-169.66246" type="sofx.sub2.p2.w8.greer.mount_location" GUID="GDlt99YTxEGOXFYluw0LZg==" />
-    <POI MapID="1564" xpos="286.309906" ypos="179.019104" zpos="-175.003891" type="sofx.sub2.p2.w8.greer.bond_of_faith" GUID="R3d3weWC5EqFF0olkkBS9Q==" />
-    <POI MapID="1564" xpos="373.755676" ypos="145.544678" zpos="-200.273483" type="sofx.sub2.p2.w8.greer.tank_ceiling" GUID="F2DrFrKENUqApXGbdVIhCg==" />
-    <POI MapID="1564" xpos="396.777191" ypos="150.024994" zpos="-169.165512" type="sofx.sub2.p2.w8.greer.dps_ceiling" GUID="Djki11RuwkOjftywcVogmg==" />
-    <POI MapID="1264" xpos="418.503204" ypos="157.865463" zpos="41.722408" type="sofx.sub2.p2.w5.dhuum.greater_death_mark.arrow" GUID="NcyTUZb0akWz6+cBo1h3xw==" />
-    <POI MapID="1264" xpos="414.401154" ypos="157.865234" zpos="-8.376388" type="sofx.sub2.p2.w5.dhuum.greater_death_mark.circle" GUID="cWjIz0N7OUK9k8JPftMoMA==" />
-    <POI MapID="1303" xpos="379.821289" ypos="33.557167" zpos="8.310473" type="sofx.sub2.p2.w6.twin_largos.split_location" GUID="RbkA8xs13UC0xaYhhp/LRA==" />
+    <POI MapID="1188" xpos="-211.083511" ypos="357.717896" zpos="85.411583" type="sofx.sub2.p2.w4.deimos.positions" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="mH7bKpX9nUiQLa3tRsWe5A==" />
+    <POI MapID="1564" xpos="259.845154" ypos="174.967529" zpos="-169.66246" type="sofx.sub2.p2.w8.camp.leap_start" GUID="GDlt99YTxEGOXFYluw0LZg==" />
+    <POI MapID="1564" xpos="286.309906" ypos="179.019104" zpos="-175.003891" type="sofx.sub2.p2.w8.camp.leap_start" GUID="R3d3weWC5EqFF0olkkBS9Q==" />
+    <POI MapID="1564" xpos="373.755676" ypos="145.544678" zpos="-200.273483" type="sofx.sub2.p2.w8.camp.paratrooper_start" GUID="F2DrFrKENUqApXGbdVIhCg==" />
+    <POI MapID="1564" xpos="396.777191" ypos="150.024994" zpos="-169.165512" type="sofx.sub2.p2.w8.camp.paratrooper_start" GUID="Djki11RuwkOjftywcVogmg==" />
+    <POI MapID="1264" xpos="418.503204" ypos="157.865463" zpos="41.722408" type="sofx.sub2.p2.w5.dhuum.greater_death_mark" GUID="NcyTUZb0akWz6+cBo1h3xw==" />
+    <POI MapID="1264" xpos="414.401154" ypos="157.865234" zpos="-8.376388" type="sofx.sub2.p2.w5.dhuum.greater_death_mark" GUID="cWjIz0N7OUK9k8JPftMoMA==" />
+    
+    <!-- Wing 5: Dhuum - Reapers -->
+    <POI MapID="1264" xpos="429.004639" ypos="157.866943" zpos="30.972677" type="sofx.sub2.p2.w5.dhuum.reapers" iconFile="Data/markers/arrow.png" GUID="2a4322f2-2678-4e56-b90f-4e22c6a0eb9c" />
+    <POI MapID="1264" xpos="427.846069" ypos="157.866943" zpos="2.031099" type="sofx.sub2.p2.w5.dhuum.reapers" iconFile="Data/markers/circle.png" GUID="934d6bdb-cbee-4c62-829e-28c9bb3a11eb" />
+    <POI MapID="1264" xpos="404.764862" ypos="157.864029" zpos="-14.870135" type="sofx.sub2.p2.w5.dhuum.reapers" iconFile="Data/markers/heart.png" GUID="912ca7cd-38f5-4804-abfa-67f3156b80ed" />
+    <POI MapID="1264" xpos="377.898773" ypos="157.860428" zpos="-6.590364" type="sofx.sub2.p2.w5.dhuum.reapers" iconFile="Data/markers/square.png" GUID="651c654a-90ed-4047-aaf6-ce47f498f0e4" />
+    <POI MapID="1264" xpos="366.220062" ypos="157.858826" zpos="19.521231" type="sofx.sub2.p2.w5.dhuum.reapers" iconFile="Data/markers/star.png" GUID="23b1313a-37c4-4ab7-95f2-e31156f99a98" />
+    <POI MapID="1264" xpos="379.02124" ypos="157.860352" zpos="44.96804" type="sofx.sub2.p2.w5.dhuum.reapers" iconFile="Data/markers/triangle.png" GUID="6a292459-e169-4f17-8486-0daa1820cfbc" />
+    <POI MapID="1264" xpos="407.546936" ypos="157.863968" zpos="49.77726" type="sofx.sub2.p2.w5.dhuum.reapers" iconFile="Data/markers/spiral.png" GUID="96daa988-17a8-4c72-887b-ad5f2cb1c60e" />
+<POI MapID="1303" xpos="379.821289" ypos="33.557167" zpos="8.310473" type="sofx.sub2.p2.w6.twin_largos.split_location" GUID="RbkA8xs13UC0xaYhhp/LRA==" />
     <POI MapID="1303" xpos="365.520172" ypos="33.557167" zpos="-84.206062" type="sofx.sub2.p2.w6.twin_largos.dps_stack" GUID="irM25J/zkU6JBC7VCu1Fpg==" />
+    <!-- Wing 6: Qadim - Lamp Paths -->
+    <POI MapID="1303" xpos="-225.488" ypos="0.512" zpos="352.110" GUID="T7HJCdJqyU2xROwc5MjeJw==" type="sofx.sub2.p2.w6.qadim.lamp_path" rotate-z="90" mapVisibility="0" minimapVisibility="0" />
+    <POI MapID="1303" xpos="-211.932" ypos="0.510" zpos="344.213" GUID="nZwO5P2tl0i+nxAUM747cg==" type="sofx.sub2.p2.w6.qadim.lamp_path" mapVisibility="0" minimapVisibility="0" />
+    <POI MapID="1303" xpos="-212.744" ypos="0.510" zpos="309.693" GUID="iMGYc9JcwU2Q2AD8b2g23w==" type="sofx.sub2.p2.w6.qadim.lamp_path" mapVisibility="0" minimapVisibility="0" />
+    <POI MapID="1303" xpos="-212.568" ypos="0.513" zpos="274.590" GUID="QxfJA4WZnEq8xXN3tjLMaA==" type="sofx.sub2.p2.w6.qadim.lamp_path" mapVisibility="0" minimapVisibility="0" />
+    <POI MapID="1303" xpos="-190.187" ypos="0.512" zpos="248.778" GUID="Jkcei9uc70qeI/EPrK6n0Q==" type="sofx.sub2.p2.w6.qadim.lamp_path" rotate-z="90" mapVisibility="0" minimapVisibility="0" />
+    <POI MapID="1303" xpos="-155.008" ypos="0.515" zpos="248.878" GUID="zQh9zQtIB0Oej/AlbgdAYA==" type="sofx.sub2.p2.w6.qadim.lamp_path" rotate-z="90" mapVisibility="0" minimapVisibility="0" />
     <!-- Wing 8: Camp - DPS Stack -->
-    <POI MapID="1564" xpos="-36.761192" ypos="192.298538" zpos="-93.551727" type="sofx.sub2.p2.w8.camp.dps_stack" iconFile="Data/icons/stack here.png" alpha="0.75" fadeNear="4000" fadeFar="4100" />
+    <POI MapID="1564" xpos="-36.761192" ypos="192.298538" zpos="-93.551727" type="sofx.sub2.p2.w8.camp.dps_stack" alpha="0.75" fadeNear="4000" fadeFar="4100" GUID="cddbccd8-e41c-4935-8725-a6ec5aaeac19" />
   </POIs>
 </OverlayData>
